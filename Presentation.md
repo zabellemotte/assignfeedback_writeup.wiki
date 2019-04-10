@@ -1,4 +1,4 @@
-WriteUp est un projet de développpement d'un outil d'annotation avancé pour les production étudiants pour les enseignants de langues. Il est pour l'instant développé uniquement pou l'enseignement de l'anglais.
+WriteUp est un projet de développpement d'un outil d'annotation avancé des productions étudiantes pour les enseignants de langues. Il est pour l'instant développé uniquement pour les devoirs en l'anglais.
 
 L'annotation de devoirs avec le feedback WriteUp repose sur 2 plugins :
 * assignfeedback_writeup est un plugin dérivé du plugin assignfeedback_comment qui permet d'associer un feedback par commentaire à un devoir; les adaptations apportées permettent de toujours copier le texte remis par l'étudiant dans le champ de commentaire et de charger l'éditeur de texte atto avec seulement une liste de boutons personnalisés associés au plugin;
