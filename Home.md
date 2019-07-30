@@ -5,3 +5,5 @@ L'annotation de devoirs avec le feedback WriteUp repose sur 2 plugins :
 - [atto_writeup](https://github.com/zabellemotte/atto_writeup) est un plugin dérive de [atto_corrections](https://moodle.org/plugins/atto_corrections) qui permet d'ajouter à l'éditeur un bouton pour taguer des erreurs types et y associer un commentaire; le plugin dérivé est composé de 6 boutons permettant de taguer 6 types d'erreurs en y associant en plus une reformulation et un degré d'erreur (erreur normale, grave ou bravo). Les erreurs peuvent aussi être marquées d'un "focus" pour indiquer qu'il s'agissait d'objectifs d'apprentissages ciblés par le devoir.
 
 Le développement d'un troisième plugin est en cours et visera à présenter un rapport statistique des erreurs types de l'ensemble des étudiants et un rapport individuel par étudiant. 
+
+Pour avoir une idée du fonctionnement de WriteUp, consultez notre [galerie de captures d'écran de WriteUp](https://h5p.org/node/482956) et visionnez la [vidéo de la présentation du projet au MoodleMOOT 2019 à Rennes](https://www.youtube.com/watch?v=F19bsn5lM3w&list=PLH_k9_qep1VH8x_VznplGqGhALa6jNCuP&index=37).
