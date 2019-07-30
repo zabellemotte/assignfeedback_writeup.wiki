@@ -6,4 +6,4 @@ L'annotation de devoirs avec le feedback WriteUp repose sur 2 plugins :
 
 Le développement d'un troisième plugin est en cours et visera à présenter un rapport statistique des erreurs types de l'ensemble des étudiants et un rapport individuel par étudiant. 
 
-Pour avoir une idée du fonctionnement de WriteUp, consultez notre [galerie de captures d'écran de WriteUp](https://h5p.org/node/482956) et visionnez la [vidéo de la présentation du projet au MoodleMOOT 2019 à Rennes](https://www.youtube.com/watch?v=F19bsn5lM3w&list=PLH_k9_qep1VH8x_VznplGqGhALa6jNCuP&index=37).
+Pour avoir une idée du fonctionnement de WriteUp, consultez notre [galerie de captures d'écran de WriteUp](https://h5p.org/node/482956){:target="_blank"} et visionnez la [vidéo de la présentation du projet au MoodleMOOT 2019 à Rennes](https://www.youtube.com/watch?v=F19bsn5lM3w&list=PLH_k9_qep1VH8x_VznplGqGhALa6jNCuP&index=37){:target="_blank"}.
